@@ -22,7 +22,7 @@ def verificarTentativa():
     return tentativa
 
 
-print(Fore.GREEN + "Letras nos lugar certo: verde")
+print(Fore.GREEN + "Letras no lugar certo: verde")
 print(Fore.YELLOW + "Letras que estão na palavra mas no lugar errado: amarelo")
 
 
@@ -66,4 +66,5 @@ while True:
             print("Opção Inválida")
 
     if opcao.lower() == "n":
+
         break
