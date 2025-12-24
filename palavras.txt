@@ -1,0 +1,10 @@
+arena, astro, atlas, banco, baile, beijo, bravo, brisa, caixa, clima,
+corpo, campo, dança, digno, drama, duplo, exame, exito, extra, falar,
+festa, focar, forte, globo, gosto, grade, grato, haver, heroi, hiato,
+horto, idolo, igual, imune, lista, jovem, jogar, justo, junto, kilo,
+laser, lapis, largo, lento, livro, lugar, macho, magro, maior, manto,
+meigo, metro, misto, moeda, mundo, navio, nobre, noite, norte, nuvem,
+cairo, olhar, ontem, ordem, outro, pacto, padre, palco, peixe, piano,
+pobre, ponto, porta, prazo, prumo, quase, queda, quota, raiva, rampa,
+corte, regra, risco, rocha, roupa, sabor, salto, senha, sinal, sorte,
+termo, tarde, tempo, terra, texto, torre, leste, usina, vazio, velho
